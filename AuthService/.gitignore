@@ -1,0 +1,45 @@
+# Compiled class files
+*.class
+*.log
+
+# Package Files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# virtual machine crash logs
+hs_err_pid*
+
+# ----------------------------------------------------------------------
+# Gradle specific
+# ----------------------------------------------------------------------
+.gradle/
+build/
+/app/build/
+
+# Ignore Gradle GUI config
+gradle-app.setting
+
+# Avoid ignoring Gradle wrapper jar file (.jar files are usually ignored)
+!gradle-wrapper.jar
+
+# Cache of project
+.gradletasknamecache
+
+# ----------------------------------------------------------------------
+# IntelliJ IDEA IDE specific
+# ----------------------------------------------------------------------
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# ----------------------------------------------------------------------
+# OS specific
+# ----------------------------------------------------------------------
+.DS_Store
+Thumbs.db
